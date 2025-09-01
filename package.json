@@ -1,0 +1,36 @@
+{
+  "name": "instaproduct-ai",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "@supabase/supabase-js": "^2.56.0",
+    "@tailwindcss/typography": "^0.5.16",
+    "brightness": "^3.0.0",
+    "framer-motion": "^12.23.12",
+    "loudness": "^0.4.2",
+    "lucide-react": "^0.541.0",
+    "next": "15.5.0",
+    "node-wifi": "^2.0.16",
+    "puppeteer": "^24.17.1",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "react-markdown": "^10.1.0",
+    "rehype-highlight": "^7.0.2",
+    "remark-gfm": "^4.0.1",
+    "web-push": "^3.6.7"
+  },
+  "devDependencies": {
+    "@eslint/eslintrc": "^3",
+    "@tailwindcss/postcss": "^4",
+    "eslint": "^9",
+    "eslint-config-next": "15.5.0",
+    "tailwindcss": "^4"
+  }
+}
